@@ -1,0 +1,21 @@
+@import '../../_variables.scss';
+
+.heroBanner {
+    background-color: steelblue;
+    height: 700px;
+    width: 100%;
+    padding-top: 100px;
+}
+
+.bannerContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    @media (width >=$breakpoint-laptop) {
+        gap: 40px;
+        align-items: flex-start;
+    }
+}

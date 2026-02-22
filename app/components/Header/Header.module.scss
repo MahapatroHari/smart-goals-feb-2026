@@ -1,0 +1,31 @@
+@import '../../_variables.scss';
+
+.headerBackground {
+    background-color: #f0f0f0;
+}
+
+.header {
+    color: #000;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 15px;
+
+    @media (width >=$breakpoint-laptop) {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+}
+
+.navLinks {
+    display: none;
+    list-style: none;
+    text-decoration: none;
+
+    @media (width >=$breakpoint-laptop) {
+        display: flex;
+        gap: 20px;
+    }
+
+
+}
